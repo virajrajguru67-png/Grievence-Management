@@ -1,0 +1,30 @@
+{
+  "name": "grievance-management-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "create-demo-accounts": "node scripts/create-demo-accounts.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed-data.js",
+    "fix-phpmyadmin": "node scripts/fix-phpmyadmin.js",
+    "view-users": "node scripts/view-users.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.16.5"
+  }
+}
+
